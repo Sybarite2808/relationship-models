@@ -1,0 +1,27 @@
+{
+  "name": "mongodb-relationship-models",
+  "version": "1.0.0",
+  "description": "MongoDB relationship modeling project demonstrating One-to-One, One-to-Many, and Many-to-Many relationships",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "relationships",
+    "database",
+    "crud"
+  ],
+  "author": "RUSHIKESHI",
+  "license": "MIT",
+  "dependencies": {
+    "mongoose": "^7.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
